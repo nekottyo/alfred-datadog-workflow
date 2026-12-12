@@ -5,7 +5,7 @@ go 1.25.0
 toolchain go1.27.5
 
 require (
-	github.com/DataDog/datadog-api-client-go/v2 v2.67.0
+	github.com/DataDog/datadog-api-client-go/v2 v2.68.0
 	github.com/deanishe/awgo v0.29.1
 	go.deanishe.net/fuzzy v1.0.0
 	gopkg.in/yaml.v3 v3.0.1
